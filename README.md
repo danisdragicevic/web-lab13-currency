@@ -2,6 +2,10 @@
 
 Converts euros to dollars, pounds or francs. Data: Frankfurter API.
 
+![CI](https://github.com/danisdragicevic/web-lab13-currency/actions/workflows/ci.yml/badge.svg)
+
+Live link: web-lab13-currency-production-21c9ce57.up.railway.app
+
 ## Run it locally
 
 ```
