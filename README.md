@@ -21,4 +21,4 @@ php vendor/bin/phpunit
 
 ## Red run (not deployed)
 
-
+Link: https://github.com/danisdragicevic/web-lab13-currency/actions/runs/52984134913

@@ -10,7 +10,7 @@ class CurrencyTest extends TestCase
     {
         $raw = ['rates' => ['USD' => 2]];
 
-        $this->assertSame(30.0, Currency::convert(10, 'USD', $raw));
+        $this->assertSame(20.0, Currency::convert(10, 'USD', $raw));
     }
 
     public function test_convert_rejects_an_unknown_currency(): void
